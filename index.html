@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyKeeper</title>
+    <link rel="stylesheet" href="style/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Expense Tracker</h1>
+        <button id="toggleTheme">🌛</button>
+        <div class="input-area">
+            <input type="text" id="expenceName" placeholder="Expense Name..">
+            <input type="number" id="amount" placeholder="Amount..">
+            <button id="addBtn">Add Transaction </button>
+        </div>
+        <hr>
+        <div id="summary">
+            <h3 id="balance">Total Balance: ₹0</h3>
+            <div id="in-ex">
+                <p id="income">Income: ₹0</p>
+                <p id="expense">Expense: ₹0</p>
+            </div>
+        </div>
+        <hr>
+        <div id="trans-list">
+            <ul id="list"></ul>
+        </div>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
